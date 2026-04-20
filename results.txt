@@ -1,0 +1,4 @@
+Size: 10, MSE: 0.000016, Output Diff: 0.008964
+Size: 100, MSE: 0.000030, Output Diff: 0.044636
+Size: 1000, MSE: 0.000089, Output Diff: 0.326084
+Size: 10000, MSE: 0.000073, Output Diff: 1.183444
